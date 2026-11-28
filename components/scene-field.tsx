@@ -210,10 +210,8 @@ export default function SceneField() {
       coreMaterial.dispose();
       inner.geometry.dispose();
       innerMaterial.dispose();
-      rings.forEach((ring) => {
-        ring.geometry.dispose();
-        ring.material.dispose();
-      });
+      rings.forEach((ring) => ring.geometry.dispose());
+      ringMaterials.forEach((material) => material.dispose());
       particleGeometry.dispose();
       particles.material.dispose();
       renderer.dispose();
